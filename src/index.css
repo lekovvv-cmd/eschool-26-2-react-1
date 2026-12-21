@@ -1,0 +1,31 @@
+body {
+  font-family: system-ui;
+  margin: auto;
+  max-width: 1100px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+article {
+  padding: 12px;
+}
+.blue {
+  background: #e2ecff;
+}
+.pink {
+  background: #ffe5ec;
+}
+.green {
+  background: #dcf6e2;
+}
+.gray {
+  background: #eef0f4;
+}
+.yellow {
+  background: #fff6ce;
+}
+.orange {
+  background: #ffe8ce;
+}
